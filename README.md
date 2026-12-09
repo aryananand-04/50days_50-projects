@@ -4,6 +4,16 @@ A collection of 50 small frontend projects I built to sharpen my HTML, CSS, and 
 
 Built one project per day over roughly two months.
 
+## Video demo
+
+[![Watch the 50 Days, 50 Projects video demo](docs/demo/overview.jpg)](docs/demo/overview.mp4)
+
+The reel moves through CSS motion, canvas drawing, interactive forms, and playable demos. It ends with Simple Timer, the collection’s 51st build.
+
+[Watch the 24-second demo](docs/demo/overview.mp4).
+
+<sub>Music by Sascha Ende, “Happy Beats / Business Moves”, Vol. 1 (edited excerpt). [Source](https://ende.app/en) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)</sub>
+
 ---
 
 | # | Project | Concepts |
